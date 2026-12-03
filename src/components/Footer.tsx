@@ -79,12 +79,20 @@ export default function Footer({ setCurrentPage }: FooterProps) {
 
               <div className="flex items-start">
                 <Mail className="h-5 w-5 text-red-600 mt-0.5 flex-shrink-0" />
-                <a
-                  href="mailto:gm@bagpaks.com"
-                  className="ml-3 text-sm text-gray-400 hover:text-white transition-colors"
-                >
-                  gm@bagpaks.com
-                </a>
+                <div className="ml-3 text-sm">
+                  <a
+                    href="mailto:gm@bagpaks.com"
+                    className="block text-gray-400 hover:text-white transition-colors"
+                  >
+                    gm@bagpaks.com
+                  </a>
+                  <a
+                    href="mailto:info@bagpaks.com"
+                    className="block text-gray-400 hover:text-white transition-colors"
+                  >
+                    info@bagpaks.com
+                  </a>
+                </div>
               </div>
 
               <div className="flex items-start">
